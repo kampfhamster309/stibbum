@@ -1,0 +1,32 @@
+{
+  "name": "stibbum",
+  "version": "0.0.0",
+  "description": "Personal planner with an MCP server",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "typecheck": "tsc",
+    "cli": "node src/cli.ts"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "hono": "^4.13.23",
+    "markdown-it": "^15.0.3",
+    "sortablejs": "^1.15.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2"
+  }
+}
